@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "Project Dust · Reborn",
+  "short_name": "Dust",
+  "description": "Affronte les gardiens, récupère leurs armes et trace ta route vers le Nexus.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#04121a",
+  "background_color": "#020c12",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "data/dust-192.20bc4521d7b1f4.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "data/dust-512.77b48a2dfd9a8d.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="fr" data-build="9d177b337bc6bd540f74" data-release="2.0.0">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#04121a">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" type="image/png" sizes="64x64" href="data/dust-64.17c50768a22ba4.png">
+  <title>Project Dust · Reborn</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="data/dust-180.39a90b31138397.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="data/game.3c1a5de2388c88.css">
+</head>
+<body>
+  <div id="game">
+    <div id="set">
+      <img id="backdrop" alt="" draggable="false"><canvas id="air"></canvas>
+    </div>
+    <div id="safe">
+      <div id="battle" hidden>
+        <div id="field"><canvas id="space"></canvas><canvas id="fx"></canvas></div>
+        <div id="hud"></div>
+      </div>
+      <main id="ui"></main>
+      <div id="modal" hidden></div>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <div id="boot">
+        <b>P R O J E C T</b><strong>DUST</strong>
+        <div class="load"><i></i></div><p id="bootstate"></p>
+        <noscript>Active JavaScript pour jouer. Enable JavaScript to play.</noscript>
+      </div>
+    </div>
+  </div>
+  <input id="importer" type="file" accept=".json,application/json" hidden>
+  <template id="licences">The MIT License
+
+Copyright © 2010-2023 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+Copyright 2016 The Saira Project Authors (omnibus.type@gmail.com), with reserved font name "Saira".
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+Copyright 2013 The Exo 2 Project Authors (https://github.com/googlefonts/Exo-2.0)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</template>
+  <script id="assets" type="application/json">{"web":true,"art":{"abyss":"data/abyss.08615f46979a4e.webp","atlas":"data/atlas.b4201620bb66f1.webp","aurore":"data/aurore.ee8f260ac0b624.webp","balise":"data/balise.109a2d1bee2c54.webp","chasseurs1":"data/chasseurs1.0b30552d6f2dfc.webp","chasseurs2":"data/chasseurs2.b57f720c416e58.webp","choeur":"data/choeur.717ece20207eb2.webp","coeur":"data/coeur.3af2665f7caf70.webp","condensateur":"data/condensateur.988a46b856c8ec.webp","couronne":"data/couronne.656a5cd75f6699.webp","escortes":"data/escortes.1fe7490f5e51d5.webp","forge":"data/forge.e0733f885690b9.webp","frontieres":"data/frontieres.dfc5e02fde364d.webp","gardiens-aube":"data/gardiens-aube.6d2ff3058661a4.webp","gardiens-forge":"data/gardiens-forge.910929f750bb0a.webp","helios":"data/helios.46ce88a3907089.webp","kits-synapse":"data/kits-synapse.75eeecbe93aa24.webp","memoire":"data/memoire.69ef15f57c1dd1.webp","midi":"data/midi.2dbb82a5f4c961.webp","orbite":"data/orbite.1081042277e6ae.webp","premier-contact":"data/premier-contact.93d1e0023de3b9.webp","rempart":"data/rempart.6c63e9ad14de94.webp","retour":"data/retour.0e60a05bca902a.webp","sillage":"data/sillage.00696571000796.webp","souffle":"data/souffle.1662cc31e45599.webp","synapse":"data/synapse.d3fb906f8651a6.webp","transit":"data/transit.038e1be1a4829d.webp","vaisseaux":"data/vaisseaux.1f1454e58695f9.webp"},"music":{"atlas":"data/atlas.3be94dc9eb7746.mp3","helios":"data/helios.bcb40828733226.mp3","nexus":"data/nexus.cf9b6e5b0c18e9.mp3","orbite":"data/orbite.10c3337fc921d4.mp3","sillage":"data/sillage.5ddfe2b31d307d.mp3"},"sfx":{"arc_caster_fire":"data/arc_caster_fire.b43205733f5efd.wav","armor_break":"data/armor_break.70f28ff6918e51.wav","bay_launch":"data/bay_launch.9b2b12b9653dba.wav","boss_spawn":"data/boss_spawn.a5c2eef0a03865.wav","explosion_carrier":"data/explosion_carrier.88ce7f0fdf6e90.wav","impact_electric":"data/impact_electric.0596ebc8052547.wav","impact_plasma":"data/impact_plasma.48037f3f285150.wav","missile_rack_fire":"data/missile_rack_fire.103a8f20e3d263.wav","module_drop":"data/module_drop.b5eb88fc47b333.wav","module_install":"data/module_install.3ec6bb262884ee.wav","mortar_pod_fire":"data/mortar_pod_fire.884b7b010f222e.wav","orbital_shredder_fire":"data/orbital_shredder_fire.ae7d97b712456a.wav","phase_klaxon":"data/phase_klaxon.34fa7b47abb69d.wav","plasma_lance_fire":"data/plasma_lance_fire.31ebeac4b2fc13.wav","railspike_fire":"data/railspike_fire.f8dc1b838d66ef.wav","repair_chime":"data/repair_chime.e4bae862b9b4b1.wav","scatter_cannon_fire":"data/scatter_cannon_fire.1691226bdca306.wav","torpedo_tube_fire":"data/torpedo_tube_fire.73517b37758420.wav"}}</script>
+  <script src="data/three.170c6789f43217.js"></script>
+  <script src="data/game.cb4f245fe6551c.js"></script>
+</body>
+</html>
