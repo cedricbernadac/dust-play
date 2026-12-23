@@ -1,6 +1,6 @@
 # Project Dust · Reborn
 
-[**Jouer ou installer**](https://cedricbernadac.github.io/dust-play/) · Version 2.0.0
+[**Jouer ou installer**](https://cedricbernadac.github.io/dust-play/) · Version 2.0.1
 
 Ce qui te chasse aujourd’hui volera à tes côtés demain.
 
